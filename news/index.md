@@ -2,6 +2,8 @@
 
 ## equatags 0.4.0
 
+CRAN release: 2026-11-15
+
 ### New features
 
 - [`equation_size()`](https://ardata-fr.github.io/equatags/reference/equation_size.md)
